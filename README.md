@@ -6,7 +6,7 @@ I'm a passionate developer from Pakistan who enjoys building practical software,
 
 I work mainly with Python and have experience building ML models, AI applications, REST APIs, backend systems, data analysis projects, and mobile applications.
 
-📫 **Email:** maoun.778899@gmail.com
+📫 **Email:** maoun.889900@gmail.com
 
 ---
 
